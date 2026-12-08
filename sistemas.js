@@ -24,7 +24,7 @@ const SISTEMAS = {
     sistemas: [
       {
         nome: "Controle Financeiro",
-        url: "https://planejamento-financeiro-q4lc.onrender.com/",
+        url: "https://financeiro.tamacavi.com.br/",
       },
       // {
       //   nome: "Outro Sistema Financeiro",
